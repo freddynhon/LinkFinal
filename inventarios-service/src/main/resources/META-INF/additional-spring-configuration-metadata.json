@@ -1,0 +1,12 @@
+{"properties": [
+  {
+    "name": "productos.service.url",
+    "type": "java.lang.String",
+    "description": "A description for 'productos.service.url'"
+  },
+  {
+    "name": "api.key",
+    "type": "java.lang.String",
+    "description": "A description for 'api.key'"
+  }
+]}

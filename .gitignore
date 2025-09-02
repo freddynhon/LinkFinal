@@ -1,0 +1,57 @@
+# -------------------------
+# Java / Maven
+# -------------------------
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.log
+
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# -------------------------
+# Spring Boot
+# -------------------------
+application-*.yml
+application-*.properties
+!application.yml
+!application.properties
+
+# -------------------------
+# IntelliJ IDEA / VSCode
+# -------------------------
+.idea/
+.vscode/
+*.iws
+*.ipr
+*.iml
+
+# -------------------------
+# OS (Mac / Linux / Windows)
+# -------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+
+# -------------------------
+# Docker
+# -------------------------
+/docker/data/
+*.pid
+*.seed
+*.bak
+
+# -------------------------
+# Logs / Temp
+# -------------------------
+*.log
+*.out
+hs_err_pid*
+replay_pid*
